@@ -1,0 +1,32 @@
+Sh1nne-Tools License (Freeware)
+
+Copyright (c) 2026 M0rph1neee. All rights reserved.
+
+Sh1nne-Tools ("the Software") is free to download and use, under these terms:
+
+1. Use. You may install and use the Software on any number of your own computers, for personal or work use,
+   free of charge.
+
+2. Sharing. You may share the official, unmodified installer, for free, as long as you also link to the
+   official download page: https://github.com/M0rph1neee/Sh1nne-Tools/releases
+
+3. You may not:
+   a) sell the Software, or include it in anything you sell or charge for;
+   b) modify, decompile, disassemble or reverse engineer the Software, except where the law where you live
+      allows it regardless of this license;
+   c) remove or change this license, the copyright notice, or the third-party notices;
+   d) publish a changed copy, or present the Software as your own.
+
+4. Third-party parts. The Software includes parts made by others (for example Slint and PawnIO modules).
+   Those parts are covered by their own licenses, listed in THIRD-PARTY-NOTICES. Nothing in this license
+   limits the rights those licenses give you.
+
+5. No warranty. The Software is provided "as is", without warranty of any kind, express or implied,
+   including fitness for a particular purpose. It runs with administrator rights and changes Windows
+   settings that you choose; use it at your own risk and keep backups of important data.
+
+6. Limitation of liability. In no event shall the author be liable for any claim, damages or other liability
+   arising from the use of, or inability to use, the Software.
+
+7. Ending. This license ends automatically if you break its terms. When it ends, you must stop using the
+   Software and delete your copies.
