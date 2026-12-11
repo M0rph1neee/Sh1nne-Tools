@@ -35,17 +35,17 @@ at the bottom keep the everyday parts within reach.
 - Windows 10 (version 2004 or later) and Windows 11, 64-bit.
 - Administrator rights: Windows asks (UAC) each time Sh1nne-Tools starts, because its sensors need them. If you say
   no, it runs without them.
-- [PawnIO](https://pawnio.eu) for the CPU's temperature and power. The installer offers PawnIO's own, unchanged setup;
-  without it, Sh1nne-Tools runs without those readings. Sh1nne-Tools only reads through PawnIO; it never changes CPU
-  or fan settings.
+- [PawnIO](https://pawnio.eu) for the CPU's temperature, clock and power, on Intel processors and on AMD Ryzen (new in
+  1.1.0). The installer offers PawnIO's own, unchanged setup; without it, Sh1nne-Tools runs without those readings.
+  Sh1nne-Tools only reads through PawnIO; it never changes CPU or fan settings.
 
 ## Install
 
-1. Download `Sh1nne-Tools-1.0.0-setup.exe` from [Releases](https://github.com/M0rph1neee/Sh1nne-Tools/releases).
+1. Download `Sh1nne-Tools-1.1.0-setup.exe` from [Releases](https://github.com/M0rph1neee/Sh1nne-Tools/releases).
 2. Check that the file is the one published: in PowerShell, run
 
    ```powershell
-   Get-FileHash .\Sh1nne-Tools-1.0.0-setup.exe -Algorithm SHA256
+   Get-FileHash .\Sh1nne-Tools-1.1.0-setup.exe -Algorithm SHA256
    ```
 
    and compare the result with the SHA-256 shown on the release page.
