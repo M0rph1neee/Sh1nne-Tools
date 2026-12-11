@@ -1,0 +1,105 @@
+name: Bug report
+description: Something in Sh1nne-Tools doesn't work as it should.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Please leave out anything personal: account names, serial
+        numbers, and file paths with your name in them.
+
+        Found a security problem? Please don't open an issue: see [SECURITY.md](https://github.com/M0rph1neee/Sh1nne-Tools/blob/main/SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: Sh1nne-Tools version
+      description: Settings > About shows it.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options:
+        - Windows 11
+        - Windows 10
+    validations:
+      required: true
+  - type: input
+    id: windows-version
+    attributes:
+      label: Windows version
+      description: "Press Win + R, type winver and press Enter. For example: 24H2 (build 26100)."
+    validations:
+      required: false
+  - type: input
+    id: cpu
+    attributes:
+      label: CPU
+      placeholder: "Intel Core i5-12450H, AMD Ryzen 5 5600H, ..."
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU
+      placeholder: "NVIDIA RTX 3050 Laptop GPU, Intel UHD, ..."
+    validations:
+      required: false
+  - type: dropdown
+    id: page
+    attributes:
+      label: Where does it happen?
+      options:
+        - Home
+        - Tasks
+        - Diagnostics
+        - RAM & Boost
+        - Cleaner
+        - Disk Health
+        - Network
+        - Notch
+        - Dock
+        - Windows
+        - Settings
+        - Installer or uninstaller
+        - Somewhere else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen
+      description: The steps, if you know them. Does it happen every time?
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. ...
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag images here, if you have any.
+    validations:
+      required: false
+  - type: textarea
+    id: log
+    attributes:
+      label: Log (optional)
+      description: |
+        The app's log is %LOCALAPPDATA%\Sh1nne-Tools\logs\app.log. Paste only the lines around the time it
+        happened, and remove your account name or anything else personal first.
+      render: text
+    validations:
+      required: false

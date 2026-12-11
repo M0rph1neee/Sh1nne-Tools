@@ -1,0 +1,19 @@
+name: Feature idea
+description: Something you'd like Sh1nne-Tools to do.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like it to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: When would you use it? What do you do now instead?
+    validations:
+      required: false
