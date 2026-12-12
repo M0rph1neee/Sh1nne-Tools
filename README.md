@@ -41,11 +41,11 @@ at the bottom keep the everyday parts within reach.
 
 ## Install
 
-1. Download `Sh1nne-Tools-1.1.0-setup.exe` from [Releases](https://github.com/M0rph1neee/Sh1nne-Tools/releases).
+1. Download `Sh1nne-Tools-1.1.1-setup.exe` from [Releases](https://github.com/M0rph1neee/Sh1nne-Tools/releases).
 2. Check that the file is the one published: in PowerShell, run
 
    ```powershell
-   Get-FileHash .\Sh1nne-Tools-1.1.0-setup.exe -Algorithm SHA256
+   Get-FileHash .\Sh1nne-Tools-1.1.1-setup.exe -Algorithm SHA256
    ```
 
    and compare the result with the SHA-256 shown on the release page.
