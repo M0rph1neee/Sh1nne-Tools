@@ -11,20 +11,23 @@ at the bottom keep the everyday parts within reach.
 
 ## Features
 
+The sidebar keeps the pages in groups. Home and Settings stand on their own.
+
 - **Home**: your whole system at a glance: CPU temperature, RAM, the health of each drive and your internet ping, with
   quick actions.
-- **Tasks**: live graphs, every running process, the apps that start at sign-in, and your other apps set lower while
-  a game runs.
-- **Diagnostics**: why the CPU slows down, risky settings, recent problems, and a short report after each game
-  session.
-- **RAM & Boost and Cleaner**: clear Windows' standby memory when a game runs short of it; uninstall programs and
-  remove what they leave behind, backed up first.
-- **Disk Health**: the health and temperature of each drive.
-- **Network**: a speed test, WARP against a direct connection, and the ping to your games' servers per city.
-- **Notch and Dock**: a capsule at the top of the screen with the clock, your stats, music, a focus timer, to-dos and
-  notifications. The Dock is an experiment, off at first.
-- **Windows**: Windows settings, apps and features in one place. Every change is written down first and can be put
-  back exactly.
+- **Monitor**: Diagnostics (why the CPU slows down, risky settings, recent problems), Tasks (live graphs, every
+  running process and the apps that start at sign-in), Network (a speed test, WARP against a direct connection and the
+  ping per city) and Disk Health (the health and temperature of each drive).
+- **Performance**: RAM & Boost clears Windows' standby memory when a game runs short of it. Debloat Tools has Windows
+  settings, apps and features with presets first; every change is written down first and can be put back exactly. The
+  Cleaner uninstalls programs and removes what they leave behind, backed up first.
+- **Game Mode**: your games, a scan for games no launcher lists, the ping to each game's servers, your other apps set
+  lower while a game runs, and a short report after each game session.
+- **Appearance**: the Notch, a capsule at the top of the screen with the clock, your stats, music, a focus timer,
+  to-dos and notifications; and the Dock, an experiment, off at first.
+- **System**: Sound, Preferences, Classic Windows Panels, Virtual Memory and Environment Variables.
+- **My protected apps** (Settings): one list you fill yourself. Automatic features never close, end or lower an app on
+  it.
 - **Updates**: once a day, Sh1nne-Tools looks for a new version and lets you know. Downloading is up to you.
 
 ![Tasks](images/tasks.png)
@@ -41,11 +44,11 @@ at the bottom keep the everyday parts within reach.
 
 ## Install
 
-1. Download `Sh1nne-Tools-1.1.1-setup.exe` from [Releases](https://github.com/M0rph1neee/Sh1nne-Tools/releases).
+1. Download `Sh1nne-Tools-2.0.0-setup.exe` from [Releases](https://github.com/M0rph1neee/Sh1nne-Tools/releases).
 2. Check that the file is the one published: in PowerShell, run
 
    ```powershell
-   Get-FileHash .\Sh1nne-Tools-1.1.1-setup.exe -Algorithm SHA256
+   Get-FileHash .\Sh1nne-Tools-2.0.0-setup.exe -Algorithm SHA256
    ```
 
    and compare the result with the SHA-256 shown on the release page.
