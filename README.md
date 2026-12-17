@@ -2,8 +2,8 @@
 
 A Windows companion app for people who play games. One window brings together what usually takes several tools: a
 live view of the system, network checks built around what games need, drive and hardware health, a cleaner and
-uninstaller, and Windows settings that can always be put back. A notch at the top of the screen and an optional dock
-at the bottom keep the everyday parts within reach.
+uninstaller, and Windows settings it writes down so they can be put back. A notch at the top of the screen and an
+optional dock at the bottom keep the everyday parts within reach.
 
 ![Home](images/home.png)
 
@@ -19,8 +19,10 @@ The sidebar keeps the pages in groups. Home and Settings stand on their own.
   running process and the apps that start at sign-in), Network (a speed test, WARP against a direct connection and the
   ping per city) and Disk Health (the health and temperature of each drive).
 - **Performance**: RAM & Boost clears Windows' standby memory when a game runs short of it. Debloat Tools has Windows
-  settings, apps and features with presets first; every change is written down first and can be put back exactly. The
-  Cleaner uninstalls programs and removes what they leave behind, backed up first.
+  settings, apps and features with presets first; every change is written down first and settings can be put back.
+  A removed app can be installed again only while the Microsoft Store still has it: a few retired apps can't, and each
+  says so before it is removed. The Cleaner uninstalls programs and removes what they leave behind: the registry parts
+  are backed up first and files go to the Recycle Bin. Junk files are deleted for good.
 - **Game Mode**: your games, a scan for games no launcher lists, the ping to each game's servers, your other apps set
   lower while a game runs, and a short report after each game session.
 - **Appearance**: the Notch, a capsule at the top of the screen with the clock, your stats, music, a focus timer,
@@ -44,11 +46,11 @@ The sidebar keeps the pages in groups. Home and Settings stand on their own.
 
 ## Install
 
-1. Download `Sh1nne-Tools-2.0.0-setup.exe` from [Releases](https://github.com/M0rph1neee/Sh1nne-Tools/releases).
+1. Download `Sh1nne-Tools-2.0.1-setup.exe` from [Releases](https://github.com/M0rph1neee/Sh1nne-Tools/releases).
 2. Check that the file is the one published: in PowerShell, run
 
    ```powershell
-   Get-FileHash .\Sh1nne-Tools-2.0.0-setup.exe -Algorithm SHA256
+   Get-FileHash .\Sh1nne-Tools-2.0.1-setup.exe -Algorithm SHA256
    ```
 
    and compare the result with the SHA-256 shown on the release page.
@@ -97,6 +99,7 @@ Sh1nne-Tools has no account, no telemetry and no ads.
 | You run a ping test (per city or per game) | Ping, or a TCP connection to port 443 if ping is blocked, to `1.1.1.1` and Amazon Web Services endpoints; per game also `www.cloudflare.com/cdn-cgi/trace` to find your country | Ping packets |
 | You run WARP vs direct (after a confirmation) | Switches WARP through Cloudflare's own `warp-cli` on your PC, then the same pings | Ping packets |
 | You run Measure while playing (after a confirmation, unless you chose not to be asked again for that game) | A traceroute (up to 30 hops) to the game's match server, then 20 pings to the server or the last router before it | Ping packets |
+| Measure while playing by itself is on (off at first): once per game session, 3 minutes after the game starts, without asking for each game | The same traceroute and pings to the game's match server | Ping packets |
 | You test the ping of servers saved while playing | The same server or router | Ping packets |
 | Lyrics are on (off at first) | `lrclib.net` | The song's title, artist, album and length |
 
