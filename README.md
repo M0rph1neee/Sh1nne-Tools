@@ -14,7 +14,7 @@ optional dock at the bottom keep the everyday parts within reach.
 The sidebar keeps the pages in groups. Home and Settings stand on their own.
 
 - **Home**: your whole system at a glance: CPU temperature, RAM, the health of each drive and your internet ping, with
-  quick actions.
+  quick actions. Once after a new install, a welcome card shows where to start; nothing changes until you click.
 - **Monitor**: Diagnostics (why the CPU slows down, risky settings, recent problems), Tasks (live graphs, every
   running process and the apps that start at sign-in), Network (a speed test, WARP against a direct connection and the
   ping per city) and Disk Health (the health and temperature of each drive).
@@ -25,6 +25,11 @@ The sidebar keeps the pages in groups. Home and Settings stand on their own.
   are backed up first and files go to the Recycle Bin. Junk files are deleted for good.
 - **Game Mode**: your games, a scan for games no launcher lists, the ping to each game's servers, your other apps set
   lower while a game runs, and a short report after each game session.
+- **Productivity**: To-do, Focus timer, Water reminder, Shelf and Notifications, each on a page of its own; the notch
+  shows the same data. Removing something from the shelf only takes it off the shelf: the file stays where it is.
+  Notifications are kept in memory only.
+- Only some kinds of file open (Shelf, Notifications): pictures, sound, video, text, zip files, PDF and
+  .docx/.xlsx/.pptx; any other kind only shows in its folder.
 - **Appearance**: the Notch, a capsule at the top of the screen with the clock, your stats, music, a focus timer,
   to-dos and notifications; and the Dock, an experiment, off at first.
 - **System**: Sound, Preferences, Classic Windows Panels, Virtual Memory and Environment Variables.
@@ -34,6 +39,8 @@ The sidebar keeps the pages in groups. Home and Settings stand on their own.
 
 ![Tasks](images/tasks.png)
 ![Network](images/network.png)
+![To-Do](images/todo.png)
+![Shelf](images/shelf.png)
 
 ## Requirements
 
@@ -46,11 +53,11 @@ The sidebar keeps the pages in groups. Home and Settings stand on their own.
 
 ## Install
 
-1. Download `Sh1nne-Tools-2.0.1-setup.exe` from [Releases](https://github.com/M0rph1neee/Sh1nne-Tools/releases).
+1. Download `Sh1nne-Tools-2.1.0-setup.exe` from [Releases](https://github.com/M0rph1neee/Sh1nne-Tools/releases).
 2. Check that the file is the one published: in PowerShell, run
 
    ```powershell
-   Get-FileHash .\Sh1nne-Tools-2.0.1-setup.exe -Algorithm SHA256
+   Get-FileHash .\Sh1nne-Tools-2.1.0-setup.exe -Algorithm SHA256
    ```
 
    and compare the result with the SHA-256 shown on the release page.
@@ -88,6 +95,10 @@ Sh1nne-Tools has no account, no telemetry and no ads.
   and sound changes for all users, the backups the Cleaner makes before removing something, the records of what an
   installer added while the Cleaner watched it (so that program can be removed cleanly later), and a copy of the boot
   settings made before the boot menu is changed.
+
+**Screenshots.** While the switch is on (Notifications page, Quick notifications), Sh1nne-Tools watches Windows'
+Screenshots folder on this PC for new pictures only. Nothing is sent anywhere, and picture names are never written to
+the log. The notification history is kept in memory only and is gone when the app closes.
 
 **Connections it makes.** Only these:
 
